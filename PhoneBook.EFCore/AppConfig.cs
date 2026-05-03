@@ -4,7 +4,7 @@
     {
         public static string GetConnectionString()
         {
-            return "Server=(localdb)\\LocalDBDemo;Database=PhoneBook;Trusted_Connection=True;";
+            return "Server=(localdb)\\RonaldProjetos;Database=PhoneBook;Trusted_Connection=True;";
         }
     }
 }
